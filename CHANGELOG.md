@@ -4,12 +4,49 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-19)
+## Unreleased (2026-12-14)
 
 <section class="features">
 
 ### Features
 
+-   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314)
+-   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409)
+-   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236)
+-   [`3c4bff3`](https://github.com/stdlib-js/stdlib/commit/3c4bff362d6316066cc5ff9f55b05b8b53c303a0) - add `blas/ext/base/ndarray/dreplicate` [(#16540)](https://github.com/stdlib-js/stdlib/pull/16540)
+-   [`1e12597`](https://github.com/stdlib-js/stdlib/commit/1e12597e2e29532cf9dbae900276e01e029ec37f) - add `blas/ext/base/gwaxpby` [(#16422)](https://github.com/stdlib-js/stdlib/pull/16422)
+-   [`e30ebb0`](https://github.com/stdlib-js/stdlib/commit/e30ebb0895102a47a72b802f5fa942943f2994af) - add `blas/ext/base/ndarray/gevery` [(#17355)](https://github.com/stdlib-js/stdlib/pull/17355)
+-   [`d7280e4`](https://github.com/stdlib-js/stdlib/commit/d7280e4ca2c4cad88aff4d9c3a2143e57d745cbc) - add C implementation for `blas/ext/base/ndarray/zany` [(#16194)](https://github.com/stdlib-js/stdlib/pull/16194)
+-   [`7d3a909`](https://github.com/stdlib-js/stdlib/commit/7d3a909e0586b3954813d109372f994dfb7e5f51) - add C implementation for `blas/ext/base/ndarray/cwxpy` [(#16175)](https://github.com/stdlib-js/stdlib/pull/16175)
+-   [`5386766`](https://github.com/stdlib-js/stdlib/commit/5386766ff6d7c86e9a80397574d567b856e94fe3) - add C implementation for `blas/ext/base/ndarray/zxpy` [(#15790)](https://github.com/stdlib-js/stdlib/pull/15790)
+-   [`f829f44`](https://github.com/stdlib-js/stdlib/commit/f829f449d43de5794143acf66bbec908149fcef5) - add C implementation for `blas/ext/base/ndarray/swxdy` [(#16187)](https://github.com/stdlib-js/stdlib/pull/16187)
+-   [`af43604`](https://github.com/stdlib-js/stdlib/commit/af436049f043a14b86b6722d17014440b772b41b) - add C implementation for `blas/ext/base/ndarray/dxmy` [(#14741)](https://github.com/stdlib-js/stdlib/pull/14741)
+-   [`8fbabbc`](https://github.com/stdlib-js/stdlib/commit/8fbabbcc8373ae69278c43362baef4dae228de2d) - add C implementation for `blas/ext/base/ndarray/dxsy` [(#14813)](https://github.com/stdlib-js/stdlib/pull/14813)
+-   [`ce67fa8`](https://github.com/stdlib-js/stdlib/commit/ce67fa8859063ad2aee9f8ef0c361d5e88752a9f) - add C implementation for `blas/ext/base/ndarray/sxdy` [(#14821)](https://github.com/stdlib-js/stdlib/pull/14821)
+-   [`ad957f0`](https://github.com/stdlib-js/stdlib/commit/ad957f0000a65fe2bb647b0745cfd63344be6d0b) - add C implementation for `blas/ext/base/ndarray/dapx` [(#16205)](https://github.com/stdlib-js/stdlib/pull/16205)
+-   [`21f283f`](https://github.com/stdlib-js/stdlib/commit/21f283fc9e83abe6f2cb8ed0cd588c240cad0c81) - add `blas/ext/base/ndarray/drrss` [(#17365)](https://github.com/stdlib-js/stdlib/pull/17365)
+-   [`6842925`](https://github.com/stdlib-js/stdlib/commit/6842925643c30957f1006a287a49b932e8393554) - add `blas/ext/base/ndarray/ssortsh` [(#16468)](https://github.com/stdlib-js/stdlib/pull/16468)
+-   [`9b1e7a7`](https://github.com/stdlib-js/stdlib/commit/9b1e7a781bcef3d02c651e21e74a2e11a4c17732) - add `blas/ext/base/ndarray/gsortsh` [(#16469)](https://github.com/stdlib-js/stdlib/pull/16469)
+-   [`19acda5`](https://github.com/stdlib-js/stdlib/commit/19acda5cad1d966127b5f536cd7f627347ff81c2) - add `blas/ext/base/ndarray/ssortins` [(#16431)](https://github.com/stdlib-js/stdlib/pull/16431)
+-   [`edbce26`](https://github.com/stdlib-js/stdlib/commit/edbce261b7ea1c71fa58e895edcc22f9d6f1c70d) - add `blas/ext/base/ndarray/gsortins` [(#16472)](https://github.com/stdlib-js/stdlib/pull/16472)
+-   [`d527247`](https://github.com/stdlib-js/stdlib/commit/d527247eb1862ffe558a206c599bbcbe1a2d6e64) - add `blas/ext/base/ndarray/zapx` [(#16387)](https://github.com/stdlib-js/stdlib/pull/16387)
+-   [`a1df01c`](https://github.com/stdlib-js/stdlib/commit/a1df01c0cc54ec24ce6ad37cfbb0130c4ec0a000) - add `blas/ext/base/ndarray/gcartesian-product` [(#16506)](https://github.com/stdlib-js/stdlib/pull/16506)
+-   [`2bf731a`](https://github.com/stdlib-js/stdlib/commit/2bf731a9632b49b074c703e7fb555c7a77a8fec6) - add `blas/ext/base/ndarray/znancount` [(#16530)](https://github.com/stdlib-js/stdlib/pull/16530)
+-   [`c1483d3`](https://github.com/stdlib-js/stdlib/commit/c1483d319ba559da872d56932f368b5f06cc0795) - add `blas/ext/base/ndarray/sapxsum` [(#16492)](https://github.com/stdlib-js/stdlib/pull/16492)
+-   [`59eae82`](https://github.com/stdlib-js/stdlib/commit/59eae82502459f1379a2e785ed3640e3a711185b) - add `blas/ext/base/ndarray/gcartesian-square` [(#16525)](https://github.com/stdlib-js/stdlib/pull/16525)
+-   [`0b645fb`](https://github.com/stdlib-js/stdlib/commit/0b645fb1cd6af1ceced141e4c659bfa3c6911295) - add `blas/ext/base/ndarray/gasumpw` [(#17207)](https://github.com/stdlib-js/stdlib/pull/17207)
+-   [`0af4560`](https://github.com/stdlib-js/stdlib/commit/0af45601a9a6ae5ac9b2ca150d99dbaf1acf232f) - add `blas/ext/base/ndarray/gapxsum` [(#16500)](https://github.com/stdlib-js/stdlib/pull/16500)
+-   [`25e8969`](https://github.com/stdlib-js/stdlib/commit/25e89694c68bc7c941ec225965296c9729e21188) - add `blas/ext/base/ndarray/snancount` [(#16526)](https://github.com/stdlib-js/stdlib/pull/16526)
+-   [`28b3301`](https://github.com/stdlib-js/stdlib/commit/28b3301831b7dc31d3f382bb27b99b9a391cd6fb) - add `blas/ext/base/ndarray/dnancount` [(#16504)](https://github.com/stdlib-js/stdlib/pull/16504)
+-   [`26c0d6c`](https://github.com/stdlib-js/stdlib/commit/26c0d6c62bc0a45603fcec8245bf02f32429bd3d) - add `blas/ext/base/ndarray/zcartesian-product` [(#16546)](https://github.com/stdlib-js/stdlib/pull/16546)
+-   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363)
+-   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340)
+-   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334)
+-   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333)
+-   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296)
+-   [`19a6cd0`](https://github.com/stdlib-js/stdlib/commit/19a6cd075592113c1ac1c8fc6abfcda3ec1ee0b6) - add `blas/ext/base/ndarray/dasumpw` [(#16217)](https://github.com/stdlib-js/stdlib/pull/16217)
+-   [`4255354`](https://github.com/stdlib-js/stdlib/commit/42553545771758506a5980f83c6a402ce3658576) - add `blas/ext/base/ndarray/sasumpw` [(#16231)](https://github.com/stdlib-js/stdlib/pull/16231)
+-   [`a169991`](https://github.com/stdlib-js/stdlib/commit/a169991c1aa3cb5f1aabd346c3769fe0862eb8da) - add `blas/ext/base/ndarray/dapxsumkbn` [(#16434)](https://github.com/stdlib-js/stdlib/pull/16434)
 -   [`fd44b9a`](https://github.com/stdlib-js/stdlib/commit/fd44b9aaf00365a40949cafb10a132b4ce8c455e) - add `blas/ext/base/ndarray/capx` [(#16402)](https://github.com/stdlib-js/stdlib/pull/16402)
 -   [`c97ec72`](https://github.com/stdlib-js/stdlib/commit/c97ec72dfc91e303bf1c9951f4f405f22447fe9a) - add `blas/ext/base/grescale-unit-range` [(#16421)](https://github.com/stdlib-js/stdlib/pull/16421)
 -   [`82c1c75`](https://github.com/stdlib-js/stdlib/commit/82c1c752f760aa92402747ccc8c56403daa064b7) - add `blas/ext/base/grescale` [(#16419)](https://github.com/stdlib-js/stdlib/pull/16419)
@@ -1089,6 +1126,10 @@
 
 ### BREAKING CHANGES
 
+-   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
+
 -   [`0ce8ad5`](https://github.com/stdlib-js/stdlib/commit/0ce8ad5383a64891cbb20e5341640bf99a4713f2): add `start` and `end` support
 
     -   Several of the \"fill\" APIs now have `start` and `end` support. To maintain previous behavior, provide additional zero-dimensional ndarrays containing the value `0` and the number of elements, respectively.
@@ -1303,6 +1344,70 @@ This release closes the following issue:
 
 <details>
 
+-   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb) - **refactor:** update `blas/ext/base/gnannsumkbn` to use separate output arrays [(#17139)](https://github.com/stdlib-js/stdlib/pull/17139) _(by Ujjwal Verma)_
+-   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - **feat:** add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314) _(by MJ, Athan Reines, Atharva Patange)_
+-   [`8f4a6b9`](https://github.com/stdlib-js/stdlib/commit/8f4a6b90ed08b7c6fa781201712b48b1e1ebdb94) - **feat:** add `blas/ext/base/ndarray/gfirst-index-not-equal` [(#17409)](https://github.com/stdlib-js/stdlib/pull/17409) _(by Atharva Patange)_
+-   [`e9843bc`](https://github.com/stdlib-js/stdlib/commit/e9843bc993dbb685415c1171c33fdb12a3fa73ef) - **feat:** add `blas/ext/base/ndarray/gfill-less-than-equal` [(#17236)](https://github.com/stdlib-js/stdlib/pull/17236) _(by Sutar Siddhram Kashinath)_
+-   [`3988cb8`](https://github.com/stdlib-js/stdlib/commit/3988cb824a02c532a930c6cfa898568267a3728f) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`0814dde`](https://github.com/stdlib-js/stdlib/commit/0814dde581658b5ef3112f3cb16469e390d02529) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`b793352`](https://github.com/stdlib-js/stdlib/commit/b7933521895e700ca780e0a5f9e4632a4b4ee956) - **docs:** update example [(#17427)](https://github.com/stdlib-js/stdlib/pull/17427) _(by stdlib-bot)_
+-   [`3c4bff3`](https://github.com/stdlib-js/stdlib/commit/3c4bff362d6316066cc5ff9f55b05b8b53c303a0) - **feat:** add `blas/ext/base/ndarray/dreplicate` [(#16540)](https://github.com/stdlib-js/stdlib/pull/16540) _(by Sutar Siddhram Kashinath, Athan Reines)_
+-   [`7ffbb0a`](https://github.com/stdlib-js/stdlib/commit/7ffbb0a1303df357f731bee83e2481115b73a0fa) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dfirst-index-equal` [(#17413)](https://github.com/stdlib-js/stdlib/pull/17413) _(by Aniket Rana)_
+-   [`1e12597`](https://github.com/stdlib-js/stdlib/commit/1e12597e2e29532cf9dbae900276e01e029ec37f) - **feat:** add `blas/ext/base/gwaxpby` [(#16422)](https://github.com/stdlib-js/stdlib/pull/16422) _(by Karan Anand, Athan Reines)_
+-   [`8375ca3`](https://github.com/stdlib-js/stdlib/commit/8375ca32a753bdf74e7824678075ef30ea84b057) - **chore:** clean-up [(#17414)](https://github.com/stdlib-js/stdlib/pull/17414) _(by Philipp Burckhardt)_
+-   [`e30ebb0`](https://github.com/stdlib-js/stdlib/commit/e30ebb0895102a47a72b802f5fa942943f2994af) - **feat:** add `blas/ext/base/ndarray/gevery` [(#17355)](https://github.com/stdlib-js/stdlib/pull/17355) _(by Atharva Patange)_
+-   [`d7280e4`](https://github.com/stdlib-js/stdlib/commit/d7280e4ca2c4cad88aff4d9c3a2143e57d745cbc) - **feat:** add C implementation for `blas/ext/base/ndarray/zany` [(#16194)](https://github.com/stdlib-js/stdlib/pull/16194) _(by MJ)_
+-   [`7d3a909`](https://github.com/stdlib-js/stdlib/commit/7d3a909e0586b3954813d109372f994dfb7e5f51) - **feat:** add C implementation for `blas/ext/base/ndarray/cwxpy` [(#16175)](https://github.com/stdlib-js/stdlib/pull/16175) _(by MJ, Athan Reines)_
+-   [`5386766`](https://github.com/stdlib-js/stdlib/commit/5386766ff6d7c86e9a80397574d567b856e94fe3) - **feat:** add C implementation for `blas/ext/base/ndarray/zxpy` [(#15790)](https://github.com/stdlib-js/stdlib/pull/15790) _(by MJ, Athan Reines)_
+-   [`f829f44`](https://github.com/stdlib-js/stdlib/commit/f829f449d43de5794143acf66bbec908149fcef5) - **feat:** add C implementation for `blas/ext/base/ndarray/swxdy` [(#16187)](https://github.com/stdlib-js/stdlib/pull/16187) _(by MJ)_
+-   [`af43604`](https://github.com/stdlib-js/stdlib/commit/af436049f043a14b86b6722d17014440b772b41b) - **feat:** add C implementation for `blas/ext/base/ndarray/dxmy` [(#14741)](https://github.com/stdlib-js/stdlib/pull/14741) _(by Arjan-P, Athan Reines, Aryan Sharma)_
+-   [`8fbabbc`](https://github.com/stdlib-js/stdlib/commit/8fbabbcc8373ae69278c43362baef4dae228de2d) - **feat:** add C implementation for `blas/ext/base/ndarray/dxsy` [(#14813)](https://github.com/stdlib-js/stdlib/pull/14813) _(by Arjan-P, Athan Reines)_
+-   [`ce67fa8`](https://github.com/stdlib-js/stdlib/commit/ce67fa8859063ad2aee9f8ef0c361d5e88752a9f) - **feat:** add C implementation for `blas/ext/base/ndarray/sxdy` [(#14821)](https://github.com/stdlib-js/stdlib/pull/14821) _(by Arjan-P)_
+-   [`ad957f0`](https://github.com/stdlib-js/stdlib/commit/ad957f0000a65fe2bb647b0745cfd63344be6d0b) - **feat:** add C implementation for `blas/ext/base/ndarray/dapx` [(#16205)](https://github.com/stdlib-js/stdlib/pull/16205) _(by MJ)_
+-   [`21f283f`](https://github.com/stdlib-js/stdlib/commit/21f283fc9e83abe6f2cb8ed0cd588c240cad0c81) - **feat:** add `blas/ext/base/ndarray/drrss` [(#17365)](https://github.com/stdlib-js/stdlib/pull/17365) _(by Debojit Dey)_
+-   [`6842925`](https://github.com/stdlib-js/stdlib/commit/6842925643c30957f1006a287a49b932e8393554) - **feat:** add `blas/ext/base/ndarray/ssortsh` [(#16468)](https://github.com/stdlib-js/stdlib/pull/16468) _(by MJ, Athan Reines)_
+-   [`9b1e7a7`](https://github.com/stdlib-js/stdlib/commit/9b1e7a781bcef3d02c651e21e74a2e11a4c17732) - **feat:** add `blas/ext/base/ndarray/gsortsh` [(#16469)](https://github.com/stdlib-js/stdlib/pull/16469) _(by MJ, Athan Reines)_
+-   [`19acda5`](https://github.com/stdlib-js/stdlib/commit/19acda5cad1d966127b5f536cd7f627347ff81c2) - **feat:** add `blas/ext/base/ndarray/ssortins` [(#16431)](https://github.com/stdlib-js/stdlib/pull/16431) _(by MJ)_
+-   [`edbce26`](https://github.com/stdlib-js/stdlib/commit/edbce261b7ea1c71fa58e895edcc22f9d6f1c70d) - **feat:** add `blas/ext/base/ndarray/gsortins` [(#16472)](https://github.com/stdlib-js/stdlib/pull/16472) _(by MJ)_
+-   [`d527247`](https://github.com/stdlib-js/stdlib/commit/d527247eb1862ffe558a206c599bbcbe1a2d6e64) - **feat:** add `blas/ext/base/ndarray/zapx` [(#16387)](https://github.com/stdlib-js/stdlib/pull/16387) _(by MJ)_
+-   [`a1df01c`](https://github.com/stdlib-js/stdlib/commit/a1df01c0cc54ec24ce6ad37cfbb0130c4ec0a000) - **feat:** add `blas/ext/base/ndarray/gcartesian-product` [(#16506)](https://github.com/stdlib-js/stdlib/pull/16506) _(by MJ, Athan Reines)_
+-   [`2bf731a`](https://github.com/stdlib-js/stdlib/commit/2bf731a9632b49b074c703e7fb555c7a77a8fec6) - **feat:** add `blas/ext/base/ndarray/znancount` [(#16530)](https://github.com/stdlib-js/stdlib/pull/16530) _(by Atharva Patange)_
+-   [`c1483d3`](https://github.com/stdlib-js/stdlib/commit/c1483d319ba559da872d56932f368b5f06cc0795) - **feat:** add `blas/ext/base/ndarray/sapxsum` [(#16492)](https://github.com/stdlib-js/stdlib/pull/16492) _(by Atharva Patange, Athan Reines)_
+-   [`59eae82`](https://github.com/stdlib-js/stdlib/commit/59eae82502459f1379a2e785ed3640e3a711185b) - **feat:** add `blas/ext/base/ndarray/gcartesian-square` [(#16525)](https://github.com/stdlib-js/stdlib/pull/16525) _(by MJ)_
+-   [`0b645fb`](https://github.com/stdlib-js/stdlib/commit/0b645fb1cd6af1ceced141e4c659bfa3c6911295) - **feat:** add `blas/ext/base/ndarray/gasumpw` [(#17207)](https://github.com/stdlib-js/stdlib/pull/17207) _(by Atharva Patange, Athan Reines)_
+-   [`0af4560`](https://github.com/stdlib-js/stdlib/commit/0af45601a9a6ae5ac9b2ca150d99dbaf1acf232f) - **feat:** add `blas/ext/base/ndarray/gapxsum` [(#16500)](https://github.com/stdlib-js/stdlib/pull/16500) _(by Atharva Patange, Athan Reines)_
+-   [`25e8969`](https://github.com/stdlib-js/stdlib/commit/25e89694c68bc7c941ec225965296c9729e21188) - **feat:** add `blas/ext/base/ndarray/snancount` [(#16526)](https://github.com/stdlib-js/stdlib/pull/16526) _(by Atharva Patange)_
+-   [`28b3301`](https://github.com/stdlib-js/stdlib/commit/28b3301831b7dc31d3f382bb27b99b9a391cd6fb) - **feat:** add `blas/ext/base/ndarray/dnancount` [(#16504)](https://github.com/stdlib-js/stdlib/pull/16504) _(by Atharva Patange)_
+-   [`26c0d6c`](https://github.com/stdlib-js/stdlib/commit/26c0d6c62bc0a45603fcec8245bf02f32429bd3d) - **feat:** add `blas/ext/base/ndarray/zcartesian-product` [(#16546)](https://github.com/stdlib-js/stdlib/pull/16546) _(by MJ)_
+-   [`9b24536`](https://github.com/stdlib-js/stdlib/commit/9b24536f2743e172650ed8466b96afc6a840ffed) - **docs:** update examples [(#17325)](https://github.com/stdlib-js/stdlib/pull/17325) _(by stdlib-bot)_
+-   [`9229aca`](https://github.com/stdlib-js/stdlib/commit/9229aca865b34717700ccec6f06e9c99d4286495) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnancount` [(#17164)](https://github.com/stdlib-js/stdlib/pull/17164) _(by Arnav Arya, Athan Reines)_
+-   [`f3e9a08`](https://github.com/stdlib-js/stdlib/commit/f3e9a0877b1a3a163b7e4e7f14d722c47962d6b8) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasum` [(#17158)](https://github.com/stdlib-js/stdlib/pull/17158) _(by Arnav Arya, Athan Reines)_
+-   [`3d739f3`](https://github.com/stdlib-js/stdlib/commit/3d739f3adcd3118e8eccb36b71e516267b2a883f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/caxpb` [(#17261)](https://github.com/stdlib-js/stdlib/pull/17261) _(by AP2203, Athan Reines)_
+-   [`aa0b7f5`](https://github.com/stdlib-js/stdlib/commit/aa0b7f5b374662fabca9f5a4819907b0008563cf) - **docs:** add missing comments [(#17251)](https://github.com/stdlib-js/stdlib/pull/17251) _(by Philipp Burckhardt)_
+-   [`e4d26cf`](https://github.com/stdlib-js/stdlib/commit/e4d26cf48ce28760462c13e7893f30fc6df88072) - **docs:** fix JSDoc examples [(#17224)](https://github.com/stdlib-js/stdlib/pull/17224) _(by anee3)_
+-   [`6a8ac90`](https://github.com/stdlib-js/stdlib/commit/6a8ac90042ac70722570617acf4485d9da6db801) - **docs:** update examples [(#17062)](https://github.com/stdlib-js/stdlib/pull/17062) _(by stdlib-bot)_
+-   [`f129080`](https://github.com/stdlib-js/stdlib/commit/f129080b302eed7102e144acd725d9af897e11fe) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ctriu` [(#17042)](https://github.com/stdlib-js/stdlib/pull/17042) _(by UJJWAL RAJ, Athan Reines)_
+-   [`e5b8408`](https://github.com/stdlib-js/stdlib/commit/e5b84080ff01ac5e003a97a538d6d58e4de0f619) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/capx` [(#17041)](https://github.com/stdlib-js/stdlib/pull/17041) _(by UJJWAL RAJ, Athan Reines)_
+-   [`98c491b`](https://github.com/stdlib-js/stdlib/commit/98c491ba668846c38b2e08e424214711bcd0621e) - **docs:** update examples [(#16999)](https://github.com/stdlib-js/stdlib/pull/16999) _(by stdlib-bot)_
+-   [`ec444f7`](https://github.com/stdlib-js/stdlib/commit/ec444f7482b0d6bfc1fb4bedcba603712fff70bb) - **feat:** add `blas/ext/base/ndarray/szeros` [(#16363)](https://github.com/stdlib-js/stdlib/pull/16363) _(by MJ)_
+-   [`fd9200b`](https://github.com/stdlib-js/stdlib/commit/fd9200bbd4598b734cf0d3506b2a2d9178b8ffcd) - **feat:** add `blas/ext/base/ndarray/dzeros` [(#16340)](https://github.com/stdlib-js/stdlib/pull/16340) _(by MJ)_
+-   [`ae96be2`](https://github.com/stdlib-js/stdlib/commit/ae96be222418c9dbef23b6edab338ae7762b5fc3) - **feat:** add `blas/ext/base/ndarray/sones` [(#16334)](https://github.com/stdlib-js/stdlib/pull/16334) _(by MJ)_
+-   [`96ad35d`](https://github.com/stdlib-js/stdlib/commit/96ad35dc937039b155cfc137dab359ef428535d2) - **feat:** add `blas/ext/base/ndarray/dones` [(#16333)](https://github.com/stdlib-js/stdlib/pull/16333) _(by MJ)_
+-   [`aab0a39`](https://github.com/stdlib-js/stdlib/commit/aab0a39ff641f6e7cc473bfc5107d0224c87844e) - **feat:** add `blas/ext/base/ndarray/dssumpw` [(#16296)](https://github.com/stdlib-js/stdlib/pull/16296) _(by MJ, Athan Reines)_
+-   [`54378ea`](https://github.com/stdlib-js/stdlib/commit/54378ea4e13473a3d2f6d6d78ac1a7e9cd6253dd) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/daxpb` [(#16936)](https://github.com/stdlib-js/stdlib/pull/16936) _(by SARTHAK)_
+-   [`755a186`](https://github.com/stdlib-js/stdlib/commit/755a1861ba104664b04d807fb2b9c64e3a02b4a7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/saxpb` [(#16944)](https://github.com/stdlib-js/stdlib/pull/16944) _(by SARTHAK)_
+-   [`d241050`](https://github.com/stdlib-js/stdlib/commit/d2410509598677c617c57d320f38472ee691b6b1) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dwax` [(#16945)](https://github.com/stdlib-js/stdlib/pull/16945) _(by SARTHAK)_
+-   [`54e5e19`](https://github.com/stdlib-js/stdlib/commit/54e5e19f1764a423b0d34da6280a00b8b235d677) - **docs:** update examples [(#16969)](https://github.com/stdlib-js/stdlib/pull/16969) _(by stdlib-bot)_
+-   [`61fde61`](https://github.com/stdlib-js/stdlib/commit/61fde61cf6ea38432509b396997fb84ae731b4fb) - **test:** clean-up and align native and non-native tests [(#16863)](https://github.com/stdlib-js/stdlib/pull/16863) _(by Ujjwal Verma)_
+-   [`2fed713`](https://github.com/stdlib-js/stdlib/commit/2fed713a78e525fc5af8c335a93a63e52860ad60) - **docs:** update related packages sections [(#16912)](https://github.com/stdlib-js/stdlib/pull/16912) _(by stdlib-bot)_
+-   [`1d5312c`](https://github.com/stdlib-js/stdlib/commit/1d5312c48b53915948077e42122b82eb872ccf9d) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcusumkbn` [(#16776)](https://github.com/stdlib-js/stdlib/pull/16776) _(by Chirag Anand)_
+-   [`bf1a7b3`](https://github.com/stdlib-js/stdlib/commit/bf1a7b3cd0d887162c30c54fec2199760a06715f) - **docs:** update example [(#16740)](https://github.com/stdlib-js/stdlib/pull/16740) _(by stdlib-bot)_
+-   [`bd7dc67`](https://github.com/stdlib-js/stdlib/commit/bd7dc671a7596140845385a9dae5d60084059d3e) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcusumors` [(#16733)](https://github.com/stdlib-js/stdlib/pull/16733) _(by KevinF718)_
+-   [`c01649e`](https://github.com/stdlib-js/stdlib/commit/c01649eeba8d3f080b2608a908fae3fa604ba5fe) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`19a6cd0`](https://github.com/stdlib-js/stdlib/commit/19a6cd075592113c1ac1c8fc6abfcda3ec1ee0b6) - **feat:** add `blas/ext/base/ndarray/dasumpw` [(#16217)](https://github.com/stdlib-js/stdlib/pull/16217) _(by MJ)_
+-   [`4255354`](https://github.com/stdlib-js/stdlib/commit/42553545771758506a5980f83c6a402ce3658576) - **feat:** add `blas/ext/base/ndarray/sasumpw` [(#16231)](https://github.com/stdlib-js/stdlib/pull/16231) _(by MJ)_
+-   [`ff3d79f`](https://github.com/stdlib-js/stdlib/commit/ff3d79fc28429aaf3495f9d2fd3ec6ca997a728d) - **docs:** update examples [(#16703)](https://github.com/stdlib-js/stdlib/pull/16703) _(by stdlib-bot)_
+-   [`a169991`](https://github.com/stdlib-js/stdlib/commit/a169991c1aa3cb5f1aabd346c3769fe0862eb8da) - **feat:** add `blas/ext/base/ndarray/dapxsumkbn` [(#16434)](https://github.com/stdlib-js/stdlib/pull/16434) _(by Atharva Patange)_
 -   [`5c704cb`](https://github.com/stdlib-js/stdlib/commit/5c704cbcb07a3a9bdb67520d7e1bad580e5f3d0d) - **docs:** update Markdown equation elements _(by stdlib-bot)_
 -   [`3f5e844`](https://github.com/stdlib-js/stdlib/commit/3f5e844be1ae43267b90f69505e7744bf5540fb1) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
 -   [`fd44b9a`](https://github.com/stdlib-js/stdlib/commit/fd44b9aaf00365a40949cafb10a132b4ce8c455e) - **feat:** add `blas/ext/base/ndarray/capx` [(#16402)](https://github.com/stdlib-js/stdlib/pull/16402) _(by MJ)_
@@ -2948,15 +3053,21 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 29 people contributed to this release. Thank you to the following contributors:
+A total of 38 people contributed to this release. Thank you to the following contributors:
 
+-   AP2203
 -   Aditya Kumar
 -   Aman Singh
+-   Aniket Rana
 -   Aniket Sonawane
 -   Arjan-P
+-   Arnav Arya
+-   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
 -   AyushiJain18270
+-   Chirag Anand
+-   Debojit Dey
 -   Deepanshu-Mehta
 -   Divyanshu
 -   Gururaj Gurram
@@ -2964,6 +3075,7 @@ A total of 29 people contributed to this release. Thank you to the following con
 -   Kamal Singh Rautela
 -   Karan Anand
 -   Kaustubh Patange
+-   KevinF718
 -   MJ
 -   Muhammad Haris
 -   Om-A-osc
@@ -2971,10 +3083,12 @@ A total of 29 people contributed to this release. Thank you to the following con
 -   Philipp Burckhardt
 -   Prajjwal Bajpai
 -   Prashant Kumar Yadav
+-   SARTHAK
 -   Sachin Pangal
 -   Sagar Ratna Chaudhary
 -   Samarth Kolarkar
 -   Sutar Siddhram Kashinath
+-   UJJWAL RAJ
 -   Uday Kakade
 -   Ujjwal Verma
 -   anee3
