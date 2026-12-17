@@ -4,12 +4,14 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-15)
+## Unreleased (2026-12-17)
 
 <section class="features">
 
 ### Features
 
+-   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460)
+-   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459)
 -   [`d5ce28c`](https://github.com/stdlib-js/stdlib/commit/d5ce28c37b05e017b2eeec3bc54c15c2e37a9592) - add `blas/ext/base/ndarray/dnanasum` [(#16256)](https://github.com/stdlib-js/stdlib/pull/16256)
 -   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241)
 -   [`21477fc`](https://github.com/stdlib-js/stdlib/commit/21477fc20a0e539838948c905d76f3e2ae3d7964) - add `blas/ext/base/ndarray/dsnansumors` [(#16314)](https://github.com/stdlib-js/stdlib/pull/16314)
@@ -1128,6 +1130,10 @@
 
 ### BREAKING CHANGES
 
+-   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
+
 -   [`d4a5c09`](https://github.com/stdlib-js/stdlib/commit/d4a5c09be5d589ffd34c83e88c2abe1bf3dd31fb): use separate output arrays
 
     -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
@@ -1346,6 +1352,13 @@ This release closes the following issue:
 
 <details>
 
+-   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c) - **refactor:** update `blas/ext/base/gnannsumpw` to use separate output arrays [(#17477)](https://github.com/stdlib-js/stdlib/pull/17477) _(by Ujjwal Verma)_
+-   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - **feat:** add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460) _(by Atharva Patange)_
+-   [`b01469b`](https://github.com/stdlib-js/stdlib/commit/b01469bb136196088e693f28f85788bf7496c2d2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ccopy-within` [(#17586)](https://github.com/stdlib-js/stdlib/pull/17586) _(by Gopal Raj Lohiya)_
+-   [`6c54f97`](https://github.com/stdlib-js/stdlib/commit/6c54f97da5104cb880e019abe5f273835fc7295f) - **docs:** update example [(#17590)](https://github.com/stdlib-js/stdlib/pull/17590) _(by stdlib-bot)_
+-   [`d2f7f09`](https://github.com/stdlib-js/stdlib/commit/d2f7f0916b4b66d294c722e83413d94bdcac94e5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcusumpw` [(#17540)](https://github.com/stdlib-js/stdlib/pull/17540) _(by Ippili Chinmayi)_
+-   [`6b51059`](https://github.com/stdlib-js/stdlib/commit/6b510598759ed4cde9e945d34dc0ae1fac8ec780) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - **feat:** add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459) _(by Atharva Patange, Athan Reines, Muhammad Haris)_
 -   [`c3e81ff`](https://github.com/stdlib-js/stdlib/commit/c3e81ff867794f1794d96772c9914cf4bd6f6fb1) - **docs:** update namespace table of contents [(#17512)](https://github.com/stdlib-js/stdlib/pull/17512) _(by stdlib-bot)_
 -   [`d5ce28c`](https://github.com/stdlib-js/stdlib/commit/d5ce28c37b05e017b2eeec3bc54c15c2e37a9592) - **feat:** add `blas/ext/base/ndarray/dnanasum` [(#16256)](https://github.com/stdlib-js/stdlib/pull/16256) _(by MJ)_
 -   [`29a8025`](https://github.com/stdlib-js/stdlib/commit/29a8025e3aa69b9f44ef7e90d72e5a6c00f06d80) - **feat:** add `blas/ext/base/ndarray/dnanasumors` [(#16241)](https://github.com/stdlib-js/stdlib/pull/16241) _(by MJ)_
@@ -3058,7 +3071,7 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 38 people contributed to this release. Thank you to the following contributors:
+A total of 40 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
 -   Aditya Kumar
@@ -3075,7 +3088,9 @@ A total of 38 people contributed to this release. Thank you to the following con
 -   Debojit Dey
 -   Deepanshu-Mehta
 -   Divyanshu
+-   Gopal Raj Lohiya
 -   Gururaj Gurram
+-   Ippili Chinmayi
 -   JoyBoy
 -   Kamal Singh Rautela
 -   Karan Anand
