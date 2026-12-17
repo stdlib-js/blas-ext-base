@@ -492,6 +492,7 @@
     "@stdlib/array-filled-by": "^0.3.1",
     "@stdlib/array-float32": "^0.2.3",
     "@stdlib/array-float64": "^0.2.3",
+    "@stdlib/array-int32": "^0.2.3",
     "@stdlib/array-linspace": "^0.2.2",
     "@stdlib/array-little-endian-float32": "^0.1.1",
     "@stdlib/array-little-endian-float64": "^0.1.1",

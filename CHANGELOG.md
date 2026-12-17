@@ -1130,6 +1130,10 @@
 
 ### BREAKING CHANGES
 
+-   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c): use separate output arrays
+
+    -   To migrate, users should provide separate output arrays instead of a single array for storing both the sum and count. This change stems from a desire to unify the API design for strided functions returning multiple scalars values, some of which may require different precision (e.g., returning a count).
+
 -   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c): use separate output arrays
 
     -   To migrate, users should provide separate output arrays for storing the `sum` and number of non-NaN elements. This change was made in order to unify API design across different precisions. E.g., using a single output array for float32 was not tenable due to relatively small safe integers before precision loss.
@@ -1352,6 +1356,7 @@ This release closes the following issue:
 
 <details>
 
+-   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c) - **refactor:** update `blas/ext/base/dnannsumors` to use separate output arrays [(#17481)](https://github.com/stdlib-js/stdlib/pull/17481) _(by Ujjwal Verma)_
 -   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c) - **refactor:** update `blas/ext/base/gnannsumpw` to use separate output arrays [(#17477)](https://github.com/stdlib-js/stdlib/pull/17477) _(by Ujjwal Verma)_
 -   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - **feat:** add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460) _(by Atharva Patange)_
 -   [`b01469b`](https://github.com/stdlib-js/stdlib/commit/b01469bb136196088e693f28f85788bf7496c2d2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/ccopy-within` [(#17586)](https://github.com/stdlib-js/stdlib/pull/17586) _(by Gopal Raj Lohiya)_
