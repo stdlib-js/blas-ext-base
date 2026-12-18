@@ -4,12 +4,19 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-17)
+## Unreleased (2026-12-18)
 
 <section class="features">
 
 ### Features
 
+-   [`1dd8ccf`](https://github.com/stdlib-js/stdlib/commit/1dd8ccf6ccb43eb52b904f81daebd13b9df782e5) - add `blas/ext/base/sindex-of-greater-than-equal-sorted` [(#15960)](https://github.com/stdlib-js/stdlib/pull/15960)
+-   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059)
+-   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131)
+-   [`6f8eca3`](https://github.com/stdlib-js/stdlib/commit/6f8eca3fb226cb825f82ed17fb31de416adf593e) - add `blas/ext/base/dindex-of-less-than-equal-sorted` [(#16045)](https://github.com/stdlib-js/stdlib/pull/16045)
+-   [`17e1c50`](https://github.com/stdlib-js/stdlib/commit/17e1c50aa60ae62ea89bde20b907ad5e17225bd8) - add `blas/ext/base/sindex-of-greater-than-equal` [(#16299)](https://github.com/stdlib-js/stdlib/pull/16299)
+-   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203)
+-   [`98bcba8`](https://github.com/stdlib-js/stdlib/commit/98bcba89f65fe5554c53a29be5c095bc13ac0201) - add `blas/ext/base/ndarray/gapxsumors` [(#17123)](https://github.com/stdlib-js/stdlib/pull/17123)
 -   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460)
 -   [`e94b8ed`](https://github.com/stdlib-js/stdlib/commit/e94b8edadf87bd9bc3177727c70e96ca8eb93015) - add `blas/ext/base/ndarray/gindex-of-same-value` [(#17459)](https://github.com/stdlib-js/stdlib/pull/17459)
 -   [`d5ce28c`](https://github.com/stdlib-js/stdlib/commit/d5ce28c37b05e017b2eeec3bc54c15c2e37a9592) - add `blas/ext/base/ndarray/dnanasum` [(#16256)](https://github.com/stdlib-js/stdlib/pull/16256)
@@ -1356,6 +1363,14 @@ This release closes the following issue:
 
 <details>
 
+-   [`5ae738c`](https://github.com/stdlib-js/stdlib/commit/5ae738cacb60fc0d745d9b7a152cf368fda98172) - **docs:** update namespace table of contents [(#17628)](https://github.com/stdlib-js/stdlib/pull/17628) _(by stdlib-bot)_
+-   [`1dd8ccf`](https://github.com/stdlib-js/stdlib/commit/1dd8ccf6ccb43eb52b904f81daebd13b9df782e5) - **feat:** add `blas/ext/base/sindex-of-greater-than-equal-sorted` [(#15960)](https://github.com/stdlib-js/stdlib/pull/15960) _(by Sachin Pangal)_
+-   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - **feat:** add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059) _(by Sutar Siddhram Kashinath, Ujjwal Verma)_
+-   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - **feat:** add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131) _(by Sutar Siddhram Kashinath, Atharva Patange)_
+-   [`6f8eca3`](https://github.com/stdlib-js/stdlib/commit/6f8eca3fb226cb825f82ed17fb31de416adf593e) - **feat:** add `blas/ext/base/dindex-of-less-than-equal-sorted` [(#16045)](https://github.com/stdlib-js/stdlib/pull/16045) _(by Sachin Pangal)_
+-   [`17e1c50`](https://github.com/stdlib-js/stdlib/commit/17e1c50aa60ae62ea89bde20b907ad5e17225bd8) - **feat:** add `blas/ext/base/sindex-of-greater-than-equal` [(#16299)](https://github.com/stdlib-js/stdlib/pull/16299) _(by Sachin Pangal)_
+-   [`0b741d8`](https://github.com/stdlib-js/stdlib/commit/0b741d812450602994826cd364126fee30a513bc) - **feat:** add `blas/ext/base/ndarray/sdsapxsumpw` [(#17203)](https://github.com/stdlib-js/stdlib/pull/17203) _(by Atharva Patange, Athan Reines)_
+-   [`98bcba8`](https://github.com/stdlib-js/stdlib/commit/98bcba89f65fe5554c53a29be5c095bc13ac0201) - **feat:** add `blas/ext/base/ndarray/gapxsumors` [(#17123)](https://github.com/stdlib-js/stdlib/pull/17123) _(by Atharva Patange)_
 -   [`ac25e87`](https://github.com/stdlib-js/stdlib/commit/ac25e87f06fce9a76a86331a52d97bacdfc6930c) - **refactor:** update `blas/ext/base/dnannsumors` to use separate output arrays [(#17481)](https://github.com/stdlib-js/stdlib/pull/17481) _(by Ujjwal Verma)_
 -   [`0f8b803`](https://github.com/stdlib-js/stdlib/commit/0f8b8033638a81ea93dc14b3eba0ca5d8d8dab0c) - **refactor:** update `blas/ext/base/gnannsumpw` to use separate output arrays [(#17477)](https://github.com/stdlib-js/stdlib/pull/17477) _(by Ujjwal Verma)_
 -   [`443cbe1`](https://github.com/stdlib-js/stdlib/commit/443cbe1d26d60c4f4ddbef75b7a60e07dcf21456) - **feat:** add `blas/ext/base/ndarray/gconjoin` [(#17460)](https://github.com/stdlib-js/stdlib/pull/17460) _(by Atharva Patange)_
