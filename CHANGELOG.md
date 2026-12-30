@@ -4,12 +4,20 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-12-18)
+## Unreleased (2026-12-30)
 
 <section class="features">
 
 ### Features
 
+-   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106)
+-   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884)
+-   [`0fa226b`](https://github.com/stdlib-js/stdlib/commit/0fa226b6337aba2bcd069eb4cb97a9b0aaada4d4) - add `blas/ext/base/dindex-of-less-than-sorted` [(#15985)](https://github.com/stdlib-js/stdlib/pull/15985)
+-   [`1fe4d5f`](https://github.com/stdlib-js/stdlib/commit/1fe4d5f9a06cc731b177d28033f8aa48e8f801b6) - add `blas/ext/base/dindex-of-less-than` [(#14971)](https://github.com/stdlib-js/stdlib/pull/14971)
+-   [`736921f`](https://github.com/stdlib-js/stdlib/commit/736921f5bc27ece4b38ce82f88094f526e944c2e) - add `blas/ext/base/sindex-of-less-than-sorted` [(#16014)](https://github.com/stdlib-js/stdlib/pull/16014)
+-   [`66eb623`](https://github.com/stdlib-js/stdlib/commit/66eb623470b1bbeff0b67de64ac16142ca823e40) - add `blas/ext/base/ndarray/sindex-of-less-than` [(#15885)](https://github.com/stdlib-js/stdlib/pull/15885)
+-   [`fdafaf7`](https://github.com/stdlib-js/stdlib/commit/fdafaf7db9eab4a04a8585b5537f60f04f79f4e9) - add `blas/ext/base/sindex-of-less-than` [(#14968)](https://github.com/stdlib-js/stdlib/pull/14968)
+-   [`8c61333`](https://github.com/stdlib-js/stdlib/commit/8c613331f3c68c81408a574dbb609a4e384ed568) - add `blas/ext/base/sindex-of-less-than-equal-sorted` [(#16280)](https://github.com/stdlib-js/stdlib/pull/16280)
 -   [`1dd8ccf`](https://github.com/stdlib-js/stdlib/commit/1dd8ccf6ccb43eb52b904f81daebd13b9df782e5) - add `blas/ext/base/sindex-of-greater-than-equal-sorted` [(#15960)](https://github.com/stdlib-js/stdlib/pull/15960)
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059)
 -   [`56f47ac`](https://github.com/stdlib-js/stdlib/commit/56f47ac6a10353f24b7c99ef6fa08e23c6d968a5) - add `blas/ext/base/ndarray/gxpby` [(#17131)](https://github.com/stdlib-js/stdlib/pull/17131)
@@ -1097,6 +1105,10 @@
 
 ### Bug Fixes
 
+-   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003)
+-   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983)
+-   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893)
+-   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788)
 -   [`9363a2f`](https://github.com/stdlib-js/stdlib/commit/9363a2f1484bfd1285f11c8c19afb34a9456a1e7) - ensure proper length calculation
 -   [`68e9817`](https://github.com/stdlib-js/stdlib/commit/68e9817663633489c4cfdd3ce190e1223ee68d16) - ensure proper length calculation and fix typos [(#16171)](https://github.com/stdlib-js/stdlib/pull/16171)
 -   [`ebec084`](https://github.com/stdlib-js/stdlib/commit/ebec0844648d51499375251f2da71a7016528245) - clamp only the upper bound and clean-up [(#16108)](https://github.com/stdlib-js/stdlib/pull/16108)
@@ -1349,9 +1361,9 @@
 
 ### Closed Issues
 
-This release closes the following issue:
+A total of 3 issues were closed in this release:
 
-[#13550](https://github.com/stdlib-js/stdlib/issues/13550)
+[#13550](https://github.com/stdlib-js/stdlib/issues/13550), [#17781](https://github.com/stdlib-js/stdlib/issues/17781), [#17885](https://github.com/stdlib-js/stdlib/issues/17885)
 
 </section>
 
@@ -1363,6 +1375,42 @@ This release closes the following issue:
 
 <details>
 
+-   [`ae54634`](https://github.com/stdlib-js/stdlib/commit/ae546347184e5bfa47a6257276241dd00c902e21) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dapxsumkbn` [(#17916)](https://github.com/stdlib-js/stdlib/pull/17916) _(by Deepanshu-Mehta)_
+-   [`dd4cba8`](https://github.com/stdlib-js/stdlib/commit/dd4cba82eb8d21e23d9665a3fe01e962b46bac76) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/clogspace` [(#17915)](https://github.com/stdlib-js/stdlib/pull/17915) _(by Deepanshu-Mehta)_
+-   [`5947229`](https://github.com/stdlib-js/stdlib/commit/5947229c4387ebcfa66c9ff5bc9f8890041221ab) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gaxpb` [(#17914)](https://github.com/stdlib-js/stdlib/pull/17914) _(by Deepanshu-Mehta)_
+-   [`73e576a`](https://github.com/stdlib-js/stdlib/commit/73e576acf3d7e6c316f06980720e95a142103be2) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/gunitspace` [(#17902)](https://github.com/stdlib-js/stdlib/pull/17902) _(by Deepanshu-Mehta)_
+-   [`5dbfff3`](https://github.com/stdlib-js/stdlib/commit/5dbfff3ff9ce3e591df200b05db08d3a3d0e7e31) - **chore:** clean-up [(#18019)](https://github.com/stdlib-js/stdlib/pull/18019) _(by Philipp Burckhardt)_
+-   [`843d73a`](https://github.com/stdlib-js/stdlib/commit/843d73a1d2cb87dd0348934b820449ee910e0539) - **fix:** use correct index increment [(#18003)](https://github.com/stdlib-js/stdlib/pull/18003) _(by Saurabh sharma, Athan Reines)_
+-   [`f3c58da`](https://github.com/stdlib-js/stdlib/commit/f3c58dac2e169f31ec9c66c28621bb972fd42805) - **docs:** fix incorrect outputs and broken examples [(#17827)](https://github.com/stdlib-js/stdlib/pull/17827) _(by Abhay Siri A M)_
+-   [`2e57f26`](https://github.com/stdlib-js/stdlib/commit/2e57f26da468c448a29f64aca9721b1369013bf7) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/zcopy-within` [(#17787)](https://github.com/stdlib-js/stdlib/pull/17787) _(by Gopal Raj Lohiya)_
+-   [`eb387d9`](https://github.com/stdlib-js/stdlib/commit/eb387d9bda3323b796e2365dfc9b925bb5291eb4) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/scopy-within` [(#17712)](https://github.com/stdlib-js/stdlib/pull/17712) _(by Gopal Raj Lohiya)_
+-   [`772d617`](https://github.com/stdlib-js/stdlib/commit/772d6178dec73d047b34007ab13e8c1581578482) - **fix:** use stride to validate input arrays [(#17983)](https://github.com/stdlib-js/stdlib/pull/17983) _(by Deepanshu-Mehta)_
+-   [`dc732b3`](https://github.com/stdlib-js/stdlib/commit/dc732b3521d102b4839d9fc92e0236c3cdd6f64f) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/swxsa` [(#17976)](https://github.com/stdlib-js/stdlib/pull/17976) _(by paradox8239-k2)_
+-   [`a04b290`](https://github.com/stdlib-js/stdlib/commit/a04b290e827ec36acba7573fa9c60f83fb7588db) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/cfill` [(#17928)](https://github.com/stdlib-js/stdlib/pull/17928) _(by Ayush Pathak)_
+-   [`3ae9ad3`](https://github.com/stdlib-js/stdlib/commit/3ae9ad3437f09945c833c1309cc903207b90192e) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnancusumkbn` [(#17952)](https://github.com/stdlib-js/stdlib/pull/17952) _(by Prakhar Singh, Athan Reines)_
+-   [`b671b45`](https://github.com/stdlib-js/stdlib/commit/b671b4513e5a9dd63ce894afa66f7c975b800867) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dfill-nan` [(#17847)](https://github.com/stdlib-js/stdlib/pull/17847) _(by Prakhar Singh, Muhammad Haris)_
+-   [`46fdb7d`](https://github.com/stdlib-js/stdlib/commit/46fdb7d9ad67746cc5d5d4b8aee635b0945cfc90) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnannsum` [(#17963)](https://github.com/stdlib-js/stdlib/pull/17963) _(by Prakhar Singh)_
+-   [`e045901`](https://github.com/stdlib-js/stdlib/commit/e045901a465e721653aa27869189d1b5c52f1514) - **refactor:** use `constants/float64/nan` in `blas/ext/base/dnanasumors` [(#17936)](https://github.com/stdlib-js/stdlib/pull/17936) _(by Prakhar Singh, Ujjwal Verma)_
+-   [`f6433f3`](https://github.com/stdlib-js/stdlib/commit/f6433f3e8da7630c20a9e4ee61733f59135ef41a) - **fix:** use the index offset when reading the first element [(#17893)](https://github.com/stdlib-js/stdlib/pull/17893) _(by Uday Gund)_
+-   [`3257d6e`](https://github.com/stdlib-js/stdlib/commit/3257d6e2ca57e9f9113c140aba9aabee56536367) - **build:** remove `-lhwy` from Wasm configuration in `blas/ext/base/dsumpw` [(#17840)](https://github.com/stdlib-js/stdlib/pull/17840) _(by Chanho Lee)_
+-   [`aa64bff`](https://github.com/stdlib-js/stdlib/commit/aa64bff6e2eec7ead26149c2ef1ef1b982caaa0c) - **fix:** ensure correct rounding of the running sum [(#17788)](https://github.com/stdlib-js/stdlib/pull/17788) _(by Abhay Siri A M)_
+-   [`373956c`](https://github.com/stdlib-js/stdlib/commit/373956c2c99cd05c5c413fbe889107af1f47ce5f) - **test:** fix filenames [(#17766)](https://github.com/stdlib-js/stdlib/pull/17766) _(by Philipp Burckhardt)_
+-   [`f1efec6`](https://github.com/stdlib-js/stdlib/commit/f1efec6f421d9d6ec1a5f159f1f3b68c5e15213e) - **docs:** fix out-of-bounds array accesses in C examples [(#17789)](https://github.com/stdlib-js/stdlib/pull/17789) _(by anee3)_
+-   [`99b9da9`](https://github.com/stdlib-js/stdlib/commit/99b9da9615bad90f6864bcf2c1e261af8ff99304) - **feat:** add Highway SIMD support to `blas/ext/base/dsumpw` [(#15106)](https://github.com/stdlib-js/stdlib/pull/15106) _(by Chanho Lee, Athan Reines)_
+-   [`e898097`](https://github.com/stdlib-js/stdlib/commit/e8980974b84c51bfc099a438a547f668b3c175c6) - **docs:** update example [(#17709)](https://github.com/stdlib-js/stdlib/pull/17709) _(by stdlib-bot)_
+-   [`af6692e`](https://github.com/stdlib-js/stdlib/commit/af6692e72bcde5a1dc50dd3f04d54710da0db9c5) - **docs:** use dedicated zero-dimensional tensor constructor in `blas/ext/base/ndarray/dcopy-within` [(#17638)](https://github.com/stdlib-js/stdlib/pull/17638) _(by Gopal Raj Lohiya)_
+-   [`0929f1b`](https://github.com/stdlib-js/stdlib/commit/0929f1bac5dbd7f5b88b9102f6c4c8bec9030dd8) - **docs:** clean-up [(#17669)](https://github.com/stdlib-js/stdlib/pull/17669) _(by Philipp Burckhardt)_
+-   [`f9be1a7`](https://github.com/stdlib-js/stdlib/commit/f9be1a7bc4a115602e425dd7c79922bcdb5a902d) - **docs:** update Markdown equation elements [(#17653)](https://github.com/stdlib-js/stdlib/pull/17653) _(by stdlib-bot)_
+-   [`b52b516`](https://github.com/stdlib-js/stdlib/commit/b52b51673a9d7f096de368c5304a1360a94974cf) - **feat:** add `blas/ext/base/ndarray/dindex-of-less-than` [(#15884)](https://github.com/stdlib-js/stdlib/pull/15884) _(by Muhammad Haris)_
+-   [`0fa226b`](https://github.com/stdlib-js/stdlib/commit/0fa226b6337aba2bcd069eb4cb97a9b0aaada4d4) - **feat:** add `blas/ext/base/dindex-of-less-than-sorted` [(#15985)](https://github.com/stdlib-js/stdlib/pull/15985) _(by Sachin Pangal)_
+-   [`1fe4d5f`](https://github.com/stdlib-js/stdlib/commit/1fe4d5f9a06cc731b177d28033f8aa48e8f801b6) - **feat:** add `blas/ext/base/dindex-of-less-than` [(#14971)](https://github.com/stdlib-js/stdlib/pull/14971) _(by Muhammad Haris, Athan Reines)_
+-   [`736921f`](https://github.com/stdlib-js/stdlib/commit/736921f5bc27ece4b38ce82f88094f526e944c2e) - **feat:** add `blas/ext/base/sindex-of-less-than-sorted` [(#16014)](https://github.com/stdlib-js/stdlib/pull/16014) _(by Sachin Pangal)_
+-   [`66eb623`](https://github.com/stdlib-js/stdlib/commit/66eb623470b1bbeff0b67de64ac16142ca823e40) - **feat:** add `blas/ext/base/ndarray/sindex-of-less-than` [(#15885)](https://github.com/stdlib-js/stdlib/pull/15885) _(by Muhammad Haris)_
+-   [`fdafaf7`](https://github.com/stdlib-js/stdlib/commit/fdafaf7db9eab4a04a8585b5537f60f04f79f4e9) - **feat:** add `blas/ext/base/sindex-of-less-than` [(#14968)](https://github.com/stdlib-js/stdlib/pull/14968) _(by Muhammad Haris, Athan Reines)_
+-   [`8c61333`](https://github.com/stdlib-js/stdlib/commit/8c613331f3c68c81408a574dbb609a4e384ed568) - **feat:** add `blas/ext/base/sindex-of-less-than-equal-sorted` [(#16280)](https://github.com/stdlib-js/stdlib/pull/16280) _(by Sachin Pangal)_
+-   [`c6c4f61`](https://github.com/stdlib-js/stdlib/commit/c6c4f6148d42d520ee377a504dfc38669a86ceba) - **docs:** update Markdown equation elements _(by stdlib-bot)_
+-   [`1e93479`](https://github.com/stdlib-js/stdlib/commit/1e9347953a0a5cd40ccc11505a0c31d9e87ddbff) - **docs:** update Markdown equation SVGs _(by stdlib-bot)_
+-   [`3d78524`](https://github.com/stdlib-js/stdlib/commit/3d785249e30d294e1423f71169ca4077056f349a) - **docs:** update example [(#17624)](https://github.com/stdlib-js/stdlib/pull/17624) _(by stdlib-bot)_
 -   [`5ae738c`](https://github.com/stdlib-js/stdlib/commit/5ae738cacb60fc0d745d9b7a152cf368fda98172) - **docs:** update namespace table of contents [(#17628)](https://github.com/stdlib-js/stdlib/pull/17628) _(by stdlib-bot)_
 -   [`1dd8ccf`](https://github.com/stdlib-js/stdlib/commit/1dd8ccf6ccb43eb52b904f81daebd13b9df782e5) - **feat:** add `blas/ext/base/sindex-of-greater-than-equal-sorted` [(#15960)](https://github.com/stdlib-js/stdlib/pull/15960) _(by Sachin Pangal)_
 -   [`4a2a95d`](https://github.com/stdlib-js/stdlib/commit/4a2a95db6c4b6280937a1207262ea9956cfc31e8) - **feat:** add `blas/ext/base/ndarray/dxpby` [(#17059)](https://github.com/stdlib-js/stdlib/pull/17059) _(by Sutar Siddhram Kashinath, Ujjwal Verma)_
@@ -3091,9 +3139,10 @@ This release closes the following issue:
 
 ### Contributors
 
-A total of 40 people contributed to this release. Thank you to the following contributors:
+A total of 47 people contributed to this release. Thank you to the following contributors:
 
 -   AP2203
+-   Abhay Siri A M
 -   Aditya Kumar
 -   Aman Singh
 -   Aniket Rana
@@ -3103,7 +3152,9 @@ A total of 40 people contributed to this release. Thank you to the following con
 -   Aryan Sharma
 -   Athan Reines
 -   Atharva Patange
+-   Ayush Pathak
 -   AyushiJain18270
+-   Chanho Lee
 -   Chirag Anand
 -   Debojit Dey
 -   Deepanshu-Mehta
@@ -3122,17 +3173,21 @@ A total of 40 people contributed to this release. Thank you to the following con
 -   Partha Das
 -   Philipp Burckhardt
 -   Prajjwal Bajpai
+-   Prakhar Singh
 -   Prashant Kumar Yadav
 -   SARTHAK
 -   Sachin Pangal
 -   Sagar Ratna Chaudhary
 -   Samarth Kolarkar
+-   Saurabh sharma
 -   Sutar Siddhram Kashinath
 -   UJJWAL RAJ
+-   Uday Gund
 -   Uday Kakade
 -   Ujjwal Verma
 -   anee3
 -   me0-0
+-   paradox8239-k2
 
 </section>
 
